@@ -1,0 +1,24 @@
+node_modules/
+playwright-report/
+test-results/
+coverage/
+dist/
+.DS_Store
+
+# Local sensitive config
+config/contacts-priority.json
+
+# Runtime outputs
+reports/*.md
+state/*.json
+state/runs/*.json
+state/screenshots/*
+state/html/*
+!state/.gitkeep
+!state/runs/.gitkeep
+!state/screenshots/.gitkeep
+!state/html/.gitkeep
+
+# Persisted auth profile should remain local-only
+state/auth/profile/
+!state/auth/.gitkeep

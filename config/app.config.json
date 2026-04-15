@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://web.whatsapp.com",
+  "headless": false,
+  "allowedHost": "web.whatsapp.com",
+  "reportDir": "reports",
+  "stateDir": "state",
+  "screenshotDir": "state/screenshots",
+  "htmlSnapshotDir": "state/html",
+  "maxSidebarRows": 40,
+  "sessionReadyTimeoutMs": 180000
+}

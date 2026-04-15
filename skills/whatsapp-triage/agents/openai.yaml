@@ -1,0 +1,4 @@
+interface:
+  display_name: "WhatsApp Triage"
+  short_description: "Login y triage seguro de WhatsApp Web"
+  default_prompt: "Ejecuta $whatsapp-triage para revisar mis chats no leídos de WhatsApp Web y generar el reporte local."

@@ -1,0 +1,23 @@
+{
+  "familia": [
+    "Contacto Familiar"
+  ],
+  "trabajo": [
+    "Jefe",
+    "Equipo Producto"
+  ],
+  "cliente": [
+    "Cliente ACME"
+  ],
+  "reclutador": [
+    "Recruiter",
+    "Talent"
+  ],
+  "amigo": [],
+  "overrides": {
+    "Grupo Direccion": {
+      "tier": "trabajo",
+      "scoreOverride": 30
+    }
+  }
+}
